@@ -1,0 +1,11 @@
+project: savantenvs/xournalpp
+target: fuzz_clipboard
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_clipboard/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_clipboard
+    libfuzzer: true
+    timeout: 10
